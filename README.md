@@ -33,7 +33,7 @@
 
 ### 💫 About Me
 
-> **Founder & COO at Solvane Technologies** • AI & Data Science Scholar 🎓  
+> **Founder & COO at Solvane Technologies** • AI & Data Science Engineer  
 > *Transforming bold ideas into high-performance web systems and intelligent data architectures.*
 
 - 🧠 **AI & DS**: Building intelligent models, data workflows, and smart algorithms.
