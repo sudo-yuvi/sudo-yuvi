@@ -78,10 +78,10 @@
 
   <!-- GitHub Stats & Top Languages Grid -->
   <a href="https://github.com/sudo-yuvi">
-    <img src="https://github-readme-stats.vercel.app/api?username=sudo-yuvi&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F43F5E&text_color=94A3B8" alt="Yuvraj's GitHub Stats" width="48%" />
+    <img src="https://github-stats-extended.vercel.app/api?username=sudo-yuvi&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F43F5E&text_color=94A3B8" alt="Yuvraj's GitHub Stats" width="48%" />
   </a>
   <a href="https://github.com/sudo-yuvi">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudo-yuvi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" width="48%" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sudo-yuvi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" width="48%" />
   </a>
 
   <br/><br/>
