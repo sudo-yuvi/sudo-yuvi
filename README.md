@@ -56,11 +56,11 @@
 
 ### 🔥 Featured Projects & Innovations
 
-#### ⚡ [YuvX Streaming Engine](https://github.com/sudo-yuvi/YuvX-app)
-> **Next-generation, cross-platform OTT live sports telecasting & low-latency streaming platform.**  
-> Built for seamless high-concurrency content distribution and cross-device media delivery.
+#### 🍽️ [Avani Royal Restaurant](https://github.com/sudo-yuvi/Avani-Royal-Restaurant)
+> **Responsive luxury restaurant web platform with an interactive menu, cart & checkout flow, and Royal Admin & Staff Portal.**  
+> Features live Kitchen Display System (KDS), table & banquet bookings, Framer Motion transitions, GSAP scroll reveals, and Three.js visuals.
 > 
-> ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) &nbsp;•&nbsp; [**View Repository ➔**](https://github.com/sudo-yuvi/YuvX-app)
+> ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) &nbsp;•&nbsp; [**View Repository ➔**](https://github.com/sudo-yuvi/Avani-Royal-Restaurant)
 
 <br/>
 
