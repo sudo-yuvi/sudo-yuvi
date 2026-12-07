@@ -16,13 +16,13 @@
     <a href="mailto:contact@iamyuvi.me">
       <img src="https://img.shields.io/badge/✉️_Email-contact@iamyuvi.me-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge" />
     </a>
-    <a href="https://github.com/SINGH0883?tab=repositories">
-      <img src="https://img.shields.io/github/stars/SINGH0883?style=for-the-badge&logo=apachespark&color=8b5cf6&logoColor=white" alt="GitHub Stars" />
+    <a href="https://github.com/sudo-yuvi?tab=repositories">
+      <img src="https://img.shields.io/github/stars/sudo-yuvi?style=for-the-badge&logo=apachespark&color=8b5cf6&logoColor=white" alt="GitHub Stars" />
     </a>
-    <a href="https://github.com/SINGH0883">
-      <img src="https://komarev.com/ghpvc/?username=SINGH0883&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+    <a href="https://github.com/sudo-yuvi">
+      <img src="https://komarev.com/ghpvc/?username=sudo-yuvi&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
     </a>
-    <a href="https://github.com/SINGH0883">
+    <a href="https://github.com/sudo-yuvi">
       <img src="https://img.shields.io/badge/Status-Building_%26_Scaling_%F0%9F%94%A5-f59e0b?style=for-the-badge" alt="Current Status" />
     </a>
   </p>
@@ -46,7 +46,7 @@
 
 <div align="center">
 
-  <a href="https://github.com/SINGH0883">
+  <a href="https://github.com/sudo-yuvi">
     <img src="https://skillicons.dev/icons?i=c,cpp,java,py,ts,js,nextjs,react,tailwind,nodejs,express,postgres,supabase,prisma,docker,git&perline=8" alt="Tech Stack" />
   </a>
 
@@ -56,19 +56,19 @@
 
 ### 🔥 Featured Projects & Innovations
 
-#### ⚡ [YuvX Streaming Engine](https://github.com/SINGH0883/YuvX-app)
+#### ⚡ [YuvX Streaming Engine](https://github.com/sudo-yuvi/YuvX-app)
 > **Next-generation, cross-platform OTT live sports telecasting & low-latency streaming platform.**  
 > Built for seamless high-concurrency content distribution and cross-device media delivery.
 > 
-> ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) &nbsp;•&nbsp; [**View Repository ➔**](https://github.com/SINGH0883/YuvX-app)
+> ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) &nbsp;•&nbsp; [**View Repository ➔**](https://github.com/sudo-yuvi/YuvX-app)
 
 <br/>
 
-#### 🌐 [TransNova Chat Translator](https://github.com/SINGH0883/TransNova)
+#### 🌐 [TransNova Chat Translator](https://github.com/sudo-yuvi/TransNova)
 > **Universal real-time web chat translator extension enabling seamless multilingual communication.**  
 > Automatically detects incoming languages and translates bidirectional messages on the fly across platforms.
 > 
-> ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![NLP](https://img.shields.io/badge/NLP_APIs-8A2BE2?style=flat-square&logo=openai&logoColor=white) ![WebExtensions](https://img.shields.io/badge/WebExtensions-FF7139?style=flat-square&logo=firefox&logoColor=white) &nbsp;•&nbsp; [**View Repository ➔**](https://github.com/SINGH0883/TransNova)
+> ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![NLP](https://img.shields.io/badge/NLP_APIs-8A2BE2?style=flat-square&logo=openai&logoColor=white) ![WebExtensions](https://img.shields.io/badge/WebExtensions-FF7139?style=flat-square&logo=firefox&logoColor=white) &nbsp;•&nbsp; [**View Repository ➔**](https://github.com/sudo-yuvi/TransNova)
 
 ---
 
@@ -77,18 +77,18 @@
 <div align="center">
 
   <!-- GitHub Stats & Top Languages Grid -->
-  <a href="https://github.com/SINGH0883">
-    <img src="https://github-readme-stats.vercel.app/api?username=SINGH0883&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F43F5E&text_color=94A3B8" alt="Yuvraj's GitHub Stats" width="48%" />
+  <a href="https://github.com/sudo-yuvi">
+    <img src="https://github-readme-stats.vercel.app/api?username=sudo-yuvi&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F43F5E&text_color=94A3B8" alt="Yuvraj's GitHub Stats" width="48%" />
   </a>
-  <a href="https://github.com/SINGH0883">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SINGH0883&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" width="48%" />
+  <a href="https://github.com/sudo-yuvi">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudo-yuvi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=94A3B8" alt="Top Languages" width="48%" />
   </a>
 
   <br/><br/>
 
   <!-- GitHub Streak Stats -->
-  <a href="https://github.com/SINGH0883">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=SINGH0883&theme=tokyonight&hide_border=true&background=0D1117&stroke=38BDF8&ring=F43F5E&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak" width="97%" />
+  <a href="https://github.com/sudo-yuvi">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=sudo-yuvi&theme=tokyonight&hide_border=true&background=0D1117&stroke=38BDF8&ring=F43F5E&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak" width="97%" />
   </a>
 
 </div>
@@ -105,8 +105,8 @@
     <img src="https://img.shields.io/badge/Website-iamyuvi.me-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
   &nbsp;
-  <a href="https://github.com/SINGH0883">
-    <img src="https://img.shields.io/badge/GitHub-SINGH0883-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/sudo-yuvi">
+    <img src="https://img.shields.io/badge/GitHub-sudo--yuvi-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   &nbsp;
   <a href="mailto:contact@iamyuvi.me">
